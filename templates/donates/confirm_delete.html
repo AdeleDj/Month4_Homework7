@@ -1,0 +1,7 @@
+<h1>Вы уверены что хотите удалить эту подписку {{ donate_id.choice_blog }} ?</h1>
+
+<form method="POST">
+    {% csfr_token %}
+    <button type="submit">Да</button>
+</form>
+<button><a href="{% url 'dt_list' %}">Нет</a></button>
